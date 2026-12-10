@@ -1,0 +1,7 @@
+out/
+dist/
+.idea/
+skills/
+*.class
+src/myRecord.txt
+.DS_Store
